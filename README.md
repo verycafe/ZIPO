@@ -2,7 +2,7 @@
 
 Zipo 是一款免费、无广告的 Android 多层压缩包视频提取工具。选择最外层压缩包，它会自动逐层解压，找到并保存里面的视频。
 
-**[下载 Zipo 1.4.3 安卓安装包](https://github.com/verycafe/ZIPO/raw/refs/heads/main/Zipo-1.4.3.apk)** · 支持 Android 8.0 及以上版本
+**[下载 Zipo 1.4.4 安卓安装包](https://github.com/verycafe/ZIPO/raw/refs/heads/main/Zipo-1.4.4.apk)** · 支持 Android 8.0 及以上版本
 
 ## 主要功能
 
